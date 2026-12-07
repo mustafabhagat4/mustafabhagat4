@@ -1,10 +1,8 @@
 <p align="center">
-  <a href="https://www.artofvfx.com/blade-runner-2049/" target="_blank">
-    <img src="https://www.artofvfx.com/wp-content/uploads/2017/05/BladeRunner2049_featurette.jpg" width="100%" alt="Blade Runner 2049 cinematic cityscape still, sourced from The Art of VFX" />
+  <a href="https://github.com/mustafabhagat4">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A0F,45:4B1D3F,100:0B6E75&height=190&section=header&text=Mustafa%20Bhagat&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Applied%20AI%20%C2%B7%20Data%20Analytics&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Mustafa Bhagat — Full-Stack Developer, Applied AI, Data Analytics" />
   </a>
 </p>
-
-<h1 align="center">Mustafa Bhagat</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=48&lines=Full-Stack+Developer;Applied+AI+%C2%B7+Data+Analytics;Computer+Engineering+%C2%B7+Pune%2C+India" alt="Animated roles: Full-Stack Developer, Applied AI, Data Analytics" />
@@ -94,5 +92,5 @@ Browse my [repositories](https://github.com/mustafabhagat4?tab=repositories) and
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:111827&height=100&section=footer&text=Build%20with%20curiosity.&fontSize=24&fontColor=FFFFFF&fontAlignY=65" width="100%" alt="Build with curiosity" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B6E75,100:090A0F&height=90&section=footer&text=Build%20with%20curiosity.&fontSize=22&fontColor=FFFFFF&fontAlignY=65" width="100%" alt="Build with curiosity" />
 </p>
