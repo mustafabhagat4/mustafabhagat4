@@ -1,18 +1,19 @@
 <p align="center">
-  <a href="https://github.com/mustafabhagat4">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A0F,45:4B1D3F,100:0B6E75&height=190&section=header&text=Mustafa%20Bhagat&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Applied%20AI%20%C2%B7%20Data%20Analytics&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Mustafa Bhagat — Full-Stack Developer, Applied AI, Data Analytics" />
+  <a href="https://github.com/mustafabhagat4/Mustafa-Portfolio">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0A0D,48:263B38,100:0B0A0D&height=190&section=header&text=Mustafa%20Bhagat&font=Instrument%20Serif&fontSize=66&fontColor=EDE8DF&fontAlignY=38&desc=FULL-STACK%20DEVELOPMENT%20%C2%B7%20APPLIED%20AI%20%C2%B7%20DATA&descSize=14&descColor=A8BDB5&descAlignY=63&animation=fadeIn" width="100%" alt="Mustafa Bhagat — full-stack development, applied AI, and data" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=48&lines=Full-Stack+Developer;Applied+AI+%C2%B7+Data+Analytics;Computer+Engineering+%C2%B7+Pune%2C+India" alt="Animated roles: Full-Stack Developer, Applied AI, Data Analytics" />
+  <img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&weight=400&size=25&duration=3200&pause=1100&color=8CB6A9&center=true&vCenter=true&width=760&height=48&lines=Code.+Data.+Intelligence.;Full-Stack+Developer;Applied+AI+%C2%B7+Data+Analytics;Computer+Engineering+%C2%B7+Pune%2C+India" alt="Animated portfolio themes: code, data, intelligence, full-stack development, applied AI, and analytics" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mustafabhagat4">LinkedIn</a> ·
-  <a href="mailto:mustafabhagat4@gmail.com">Email</a> ·
-  <a href="https://github.com/mustafabhagat4?tab=repositories">GitHub projects</a> ·
-  <a href="https://www.instagram.com/filmpulse_/">Instagram · 200K+ followers</a>
+  <a href="https://github.com/mustafabhagat4/Mustafa-Portfolio"><img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-0B0A0D?style=for-the-badge&logo=vercel&logoColor=A8C8BB&labelColor=0B0A0D" alt="View portfolio source on GitHub" /></a>
+  <a href="https://www.linkedin.com/in/mustafabhagat4"><img src="https://img.shields.io/badge/LINKEDIN-263B38?style=for-the-badge&logo=linkedin&logoColor=EDE8DF" alt="LinkedIn profile" /></a>
+  <a href="mailto:mustafabhagat4@gmail.com"><img src="https://img.shields.io/badge/EMAIL-263B38?style=for-the-badge&logo=gmail&logoColor=EDE8DF" alt="Email Mustafa" /></a>
+  <a href="https://github.com/mustafabhagat4?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-263B38?style=for-the-badge&logo=github&logoColor=EDE8DF" alt="GitHub projects" /></a>
+  <a href="https://www.instagram.com/filmpulse_/"><img src="https://img.shields.io/badge/INSTAGRAM%20%C2%B7%20200K%2B-263B38?style=for-the-badge&logo=instagram&logoColor=EDE8DF" alt="Instagram · 200K+ followers" /></a>
 </p>
 
 ---
@@ -87,10 +88,11 @@ Built a MERN food ordering platform, designed REST API endpoints, integrated fro
 Browse my [repositories](https://github.com/mustafabhagat4?tab=repositories) and [contribution activity](https://github.com/mustafabhagat4).
 
 <p align="center">
+  <a href="https://github.com/mustafabhagat4/Mustafa-Portfolio"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0B0A0D?style=for-the-badge&logo=vercel&logoColor=A8C8BB&labelColor=0B0A0D" alt="Explore Mustafa's portfolio" /></a>
   <a href="https://www.linkedin.com/in/mustafabhagat4">LinkedIn</a> ·
   <a href="mailto:mustafabhagat4@gmail.com">Email me</a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B6E75,100:090A0F&height=90&section=footer&text=Build%20with%20curiosity.&fontSize=22&fontColor=FFFFFF&fontAlignY=65" width="100%" alt="Build with curiosity" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0A0D,60:263B38,100:0B0A0D&height=90&section=footer&text=Build%20with%20curiosity.&font=Instrument%20Serif&fontSize=25&fontColor=EDE8DF&fontAlignY=65" width="100%" alt="Build with curiosity" />
 </p>
