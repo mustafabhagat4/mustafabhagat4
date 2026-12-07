@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/mustafabhagat4/Mustafa-Portfolio">
+  <a href="https://mustafa-portfolio-ochre.vercel.app/">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0A0D,48:263B38,100:0B0A0D&height=190&section=header&text=Mustafa%20Bhagat&font=Instrument%20Serif&fontSize=66&fontColor=EDE8DF&fontAlignY=38&desc=FULL-STACK%20DEVELOPMENT%20%C2%B7%20APPLIED%20AI%20%C2%B7%20DATA&descSize=14&descColor=A8BDB5&descAlignY=63&animation=fadeIn" width="100%" alt="Mustafa Bhagat — full-stack development, applied AI, and data" />
   </a>
 </p>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mustafabhagat4/Mustafa-Portfolio"><img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-0B0A0D?style=for-the-badge&logo=vercel&logoColor=A8C8BB&labelColor=0B0A0D" alt="View portfolio source on GitHub" /></a>
+  <a href="https://mustafa-portfolio-ochre.vercel.app/"><img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-0B0A0D?style=for-the-badge&logo=vercel&logoColor=A8C8BB&labelColor=0B0A0D" alt="View live portfolio" /></a>
   <a href="https://www.linkedin.com/in/mustafabhagat4"><img src="https://img.shields.io/badge/LINKEDIN-263B38?style=for-the-badge&logo=linkedin&logoColor=EDE8DF" alt="LinkedIn profile" /></a>
   <a href="mailto:mustafabhagat4@gmail.com"><img src="https://img.shields.io/badge/EMAIL-263B38?style=for-the-badge&logo=gmail&logoColor=EDE8DF" alt="Email Mustafa" /></a>
   <a href="https://github.com/mustafabhagat4?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-263B38?style=for-the-badge&logo=github&logoColor=EDE8DF" alt="GitHub projects" /></a>
@@ -88,7 +88,8 @@ Built a MERN food ordering platform, designed REST API endpoints, integrated fro
 Browse my [repositories](https://github.com/mustafabhagat4?tab=repositories) and [contribution activity](https://github.com/mustafabhagat4).
 
 <p align="center">
-  <a href="https://github.com/mustafabhagat4/Mustafa-Portfolio"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0B0A0D?style=for-the-badge&logo=vercel&logoColor=A8C8BB&labelColor=0B0A0D" alt="Explore Mustafa's portfolio" /></a>
+  <a href="https://mustafa-portfolio-ochre.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0B0A0D?style=for-the-badge&logo=vercel&logoColor=A8C8BB&labelColor=0B0A0D" alt="Open the live portfolio" /></a>
+  <a href="https://github.com/mustafabhagat4/Mustafa-Portfolio">Source code</a> ·
   <a href="https://www.linkedin.com/in/mustafabhagat4">LinkedIn</a> ·
   <a href="mailto:mustafabhagat4@gmail.com">Email me</a>
 </p>
