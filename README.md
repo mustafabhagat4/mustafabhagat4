@@ -41,11 +41,11 @@ I’m a Computer Engineering graduate from Pune interested in full-stack develop
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏗️ SiteIQ</h3>
+      <h3>🏗️ <a href="https://github.com/mustafabhagat4/SiteIQ-EPC-Intelligence">SiteIQ</a></h3>
       <p><b>AI-powered EPC project intelligence · ET AI Hackathon 2026</b></p>
       <p>Worked across five modules: specification compliance, schedule risk, supply chain visibility, commissioning QA, and document Q&A. Built frontend architecture and API integration; developed the document Q&A workflow with PDF chunking, vector retrieval, Gemini, and cited responses.</p>
       <p><code>React 19</code> <code>FastAPI</code> <code>LangChain</code> <code>ChromaDB</code> <code>Gemini</code></p>
-      <p><i>Hackathon project; source is not currently published on GitHub.</i></p>
+      <p><i>Team project with Taher Madraswala.</i> <a href="https://github.com/mustafabhagat4/SiteIQ-EPC-Intelligence">View the project →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 Emotion Detection from Text</h3>
